@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.bak
+*.spec.bak
+.env
+sorting_box_targets.json
+undo_history.json
+*.db

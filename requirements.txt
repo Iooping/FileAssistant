@@ -1,0 +1,7 @@
+customtkinter
+send2trash
+watchdog
+Pillow
+mutagen
+PyMuPDF
+python-docx
